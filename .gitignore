@@ -1,0 +1,8 @@
+# Compiled binaries & object files
+*.exe
+*.out
+*.o
+
+# Runtime student database & temporary files
+*.dat
+*.tmp
